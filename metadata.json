@@ -1,0 +1,6 @@
+{
+  "name": "萌宠教室",
+  "description": "一款面向小学班级的课堂激励与宠物伙伴养成应用。学生认养专属宠物，根据课堂表现升级进化，在共享花草园中快乐互动！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
